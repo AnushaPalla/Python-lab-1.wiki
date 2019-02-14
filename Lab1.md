@@ -21,7 +21,14 @@ Name: Anusha Palla
       Here we input a string with random recurrent characters. We will be finding a substring that has a non repeating characters. we also find out the length of that sub string.
     Output:
        Gives sub string without repeating characters along with the length
-5)Library Management System(eg: Student, Book, Faculty, Department etc.)
+5) Library Management System(eg: Student, Book, Faculty, Department etc.)
     Explanation: 
-      Here we created 
+      Here we created a super class Public, 2 parents classes namely Student and Book. These super classes inherit their properties from the super class. We have one class namely Librarian which takes the details from super class. We have a child class Borrow_book which inherits its properties from both Student and  Book thus showing an example of multiple inheritance.
+    Output:
+       Display the details of student and books.
+6) Download a Web Page contains a table using Request library, then parse the page using Beautiful soup library. 
+    Explanation:
+      Here we have a web Page containing the list of countries and there capitals. We need to store the details in a html file. We made use of Beautiful soap library, and parsed the html code. We then store the details in a table format in another html file.
+    Output:
+       File containing the details in the mentioned format. 
 
