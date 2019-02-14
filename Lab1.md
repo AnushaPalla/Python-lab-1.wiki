@@ -44,9 +44,10 @@
 ![](https://github.com/AnushaPalla/Python-lab-1/blob/master/Documentation/students1.JPG)
 
 ![](https://github.com/AnushaPalla/Python-lab-1/blob/master/Documentation/students2.JPG)
+
    **Output:**
 
-    Gives the details of students who are attending both the classes and  students who are not common in both the classes.
+     Gives the details of students who are attending both the classes and  students who are not common in both the classes.
 
 ![](https://github.com/AnushaPalla/Python-lab-1/blob/master/Documentation/studentoutput.JPG)
 
